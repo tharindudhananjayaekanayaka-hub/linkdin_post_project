@@ -3,7 +3,6 @@
 # =========================
 .DS_Store
 .idea/
-.vscode/
 *.suo
 *.ntvs*
 *.njsproj
@@ -13,8 +12,6 @@
 # =========================
 # Environment Variables
 # =========================
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -52,3 +49,5 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+config.bat
+node_modules
